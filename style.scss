@@ -156,7 +156,7 @@ body {
       transform: translate(-50%, -100%);
       width: 8vmin;
       height: 8vmin;
-      background-color: #6bf0ff;
+      background-color: #f78f9c;
       filter: blur(10vmin);
     }
   }
@@ -168,8 +168,8 @@ body {
     width: 8vmin;
     height: 11vmin;
     border-radius: 51% 49% 47% 53% / 44% 45% 55% 69%;
-    background-color: #a7ffee;
-    background-image: linear-gradient(to top, #54b8aa, #a7ffee);
+    background-color: #f78f9c;
+    background-image: linear-gradient(to top, #ff66b2, #e683d7);
     transform-origin: bottom center;
     opacity: 0.9;
     box-shadow: inset 0 0 2vmin rgba(255, 255, 255, 0.5);
@@ -192,7 +192,7 @@ body {
       transform-origin: bottom left;
       border-radius: 4vmin 10vmin 4vmin 4vmin;
       transform: translate(-0%, 18%) rotateX(70deg) rotate(-43deg);
-      background-image: linear-gradient(to top, #39c6d6, #a7ffee);
+      background-image: linear-gradient(to top, #ff66b2, #f78f9c);
       z-index: 1;
       opacity: 0.8;
     }
@@ -321,7 +321,7 @@ body {
           transparent 1px,
           transparent 12px
         ),
-        linear-gradient(90deg, rgb(255, 235, 18), rgb(255, 206, 0));
+        linear-gradient(90deg, rgba(255, 18, 204, 0.527), rgb(255, 18, 204, 0.527));
     }
   }
 
@@ -399,7 +399,7 @@ body {
     bottom: 0vmin;
     width: 1vmin;
     height: 1vmin;
-    background-color: rgb(255, 251, 0);
+    background-color: rgb(255, 18, 204, 0.527);
     border-radius: 50%;
     filter: blur(0.2vmin);
     animation: light-ans 4s linear infinite backwards;
