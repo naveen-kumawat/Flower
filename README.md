@@ -1,10 +1,10 @@
 # Flower
 This repository contains examples and tutorials for the web technologies HTML, SCSS, and JS.
 
-### Downlode BrainQ — Math & Logic Puzzles Free App😉👇
+### Download BrainQ: Math & Reasoning Puzzles — a free, beautiful, and interactive puzzle app.😉👇
 https://play.google.com/store/apps/details?id=com.mathiqbox.mathiqbox
 
-Or Search on Playstore "BrainQ — Math & Logic Puzzles"
+Or Search on Playstore "BrainQ: Math Reasoning Puzzles"
 
 ### Downlode Source code from github
 Using This : 
